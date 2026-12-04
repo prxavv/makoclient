@@ -150,7 +150,7 @@ use winit::event_loop::{ControlFlow, EventLoop};
 #[global_allocator]
 static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
 
-const OFFLINE_ALLOWED: bool = cfg!(any(debug_assertions, feature = "dev"));
+const OFFLINE_ALLOWED: bool = true;
 
 fn main() -> Result<()> {
     startup::begin();
